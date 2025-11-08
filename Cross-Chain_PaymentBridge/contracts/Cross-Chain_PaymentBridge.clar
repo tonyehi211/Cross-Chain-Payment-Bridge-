@@ -201,7 +201,6 @@
         (ok true)
     )
 )
-
 ;; Refund a swap after deadline expires
 (define-public (refund-swap (swap-id uint))
     (let
