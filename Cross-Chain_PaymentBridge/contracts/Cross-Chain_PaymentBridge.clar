@@ -234,7 +234,6 @@
         (ok true)
     )
 )
-
 ;; Admin: Withdraw collected fees (owner only)
 (define-public (withdraw-fees (amount uint))
     (begin
