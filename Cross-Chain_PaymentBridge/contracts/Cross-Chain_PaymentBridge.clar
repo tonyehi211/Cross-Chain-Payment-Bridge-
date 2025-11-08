@@ -111,7 +111,6 @@
 )
 
 ;; Public functions
-
 ;; Initialize a new atomic swap
 (define-public (initiate-swap
     (recipient principal)
