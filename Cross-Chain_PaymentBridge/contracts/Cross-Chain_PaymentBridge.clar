@@ -264,7 +264,6 @@
         (ok true)
     )
 )
-
 ;; Initialize contract
 (begin
     (var-set swap-counter u0)
