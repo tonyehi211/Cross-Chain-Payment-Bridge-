@@ -244,7 +244,6 @@
         (ok true)
     )
 )
-
 ;; Emergency function: Cancel pending swap (only initiator, only if deadline passed)
 (define-public (emergency-cancel (swap-id uint))
     (let
