@@ -170,7 +170,6 @@
         (ok swap-id)
     )
 )
-
 ;; Claim a swap by revealing the secret
 (define-public (claim-swap (swap-id uint) (secret (buff 32)))
     (let
